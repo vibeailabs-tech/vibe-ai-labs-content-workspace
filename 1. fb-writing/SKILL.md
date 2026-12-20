@@ -96,15 +96,15 @@ Các bước sau thực hiện ngầm. Không đưa dàn ý hay ghi chú nội b
    - Có câu nào lặp ý hoặc sáo rỗng không?
    - CTA có khớp với mục tiêu bài không?
    - Có tuyên bố nào vượt quá thông tin đang có không?
-   
+
    Lưu đúng phần sẽ đăng, từ dòng tiêu đề có emoji đến hết bài, vào một file tạm. Không đưa nhãn “BÀI VIẾT FACEBOOK” hay ghi chú biên tập vào file. Chạy script theo đường dẫn từ thư mục gốc của skill này:
-   
+
    ```bash
    python3 <thư-mục-skill>/scripts/check_post.py <file-bài> --type content   # hoặc --type service
    # Với bản tin AI, dùng --type content --news để bắt cả trường hợp quên tiền tố
    # thêm --target-words <số> khi người dùng yêu cầu độ dài cụ thể
    ```
-   
+
    Đọc kỹ từng cảnh báo: sửa những cảnh báo đúng, rồi chạy lại cho đến khi chỉ còn cảnh báo bạn chắc chắn là hợp lệ (ví dụ số liệu do người dùng cung cấp kèm nguồn). Script chỉ hỗ trợ phán đoán, không thay thế phán đoán.
 7. **Xuất bản nháp:** mặc định chỉ trả **một** bản tốt nhất. Nếu người dùng muốn nhiều phiên bản, mỗi bản phải khác nhau thật sự về góc tiếp cận, không chỉ thay vài từ.
 

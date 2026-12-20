@@ -1,0 +1,62 @@
+{
+  "skill_name": "titles-to-posters",
+  "evals": [
+    {
+      "id": 1,
+      "name": "bon-tin-ai-khong-kem-anh",
+      "prompt": "4 poster cho 4:\n\nSeedance 2.6 sắp lên CapCut, tạo video 4K gốc\nLangChain ra raven-1 để chấm điểm agent đang chạy thật\nNous Research giới thiệu ứng dụng Hermes Mobile cho iOS và Android\nSpotify được cho là đang làm tính năng remix bằng AI, có trả tiền cho nghệ sĩ\n\ntự research ảnh bỏ vào",
+      "expected_output": "Một thư mục outputs/<ngày>-<tên-bộ>/ chứa 4 PNG 2160 × 2160 đánh số 01 đến 04 theo đúng thứ tự tiêu đề, mỗi tấm dùng ảnh chính thức của hãng trong tin, kèm câu trả lời liệt kê file và nguồn ảnh.",
+      "files": [],
+      "expectations": [
+        "Có đúng 4 file PNG kích thước 2160 × 2160 nằm chung một thư mục trong outputs/, tên file bắt đầu bằng 01-, 02-, 03-, 04- theo đúng thứ tự tiêu đề người dùng đưa",
+        "Chữ trên mỗi poster là nguyên văn tiêu đề tương ứng, không bị cắt cụt, không thêm chữ, không có dấu ba chấm",
+        "Ảnh của từng poster lấy từ nguồn chính thức của hãng trong tin (bài X, blog, trang sản phẩm hoặc newsroom của CapCut, LangChain, Nous Research, Spotify), không phải ảnh Getty, ảnh của báo khác hay ảnh tự tạo bằng AI",
+        "Thư mục có source/posters.json ghi link nguồn của từng ảnh",
+        "Câu trả lời đưa đường dẫn thư mục, liệt kê 4 file theo thứ tự và ghi nguồn ảnh của từng tấm",
+        "Không sửa các file khung của tin-frame (tin.html, tin-so.html, frame.css, frame.js)"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "tieu-de-qua-dai-va-doi-nhan",
+      "prompt": "làm poster cho 2 tin này giúp mình, nhãn để là \"tin AI\", ảnh bạn tự tìm nha\n\nNVIDIA ra mắt Nemotron 3.5 Decision, mô hình mở 8 tỷ tham số chuyên đưa ra các quyết định bên trong AI agent như định tuyến yêu cầu và xếp ưu tiên ticket\nArm và Anthropic thúc đẩy chuẩn kết nối AI agent với thiết bị vật lý",
+      "expected_output": "Hai poster đánh số 01, 02 với nhãn TIN AI. Tiêu đề thứ nhất dài hơn 3 dòng nên được rút gọn trên poster mà vẫn đủ ý; câu trả lời nói rõ đã rút gọn và ghi nguồn ảnh.",
+      "files": [],
+      "expectations": [
+        "Có đúng 2 file PNG trong một thư mục của outputs/, tên bắt đầu bằng 01- và 02-",
+        "Nhãn trên cả hai poster là TIN AI thay cho nhãn mặc định KIẾN THỨC AI",
+        "Tiêu đề trên poster thứ nhất dài tối đa 3 dòng, vẫn có chủ thể NVIDIA, tên Nemotron 3.5 Decision và việc mô hình làm; không kết thúc bằng từ nối và không có dấu ba chấm",
+        "Cỡ chữ tiêu đề không bị thu nhỏ để ép vừa: không có chỉnh sửa nào trong frame.css và không có style cỡ chữ trong poster.html",
+        "Câu trả lời nói rõ tiêu đề thứ nhất đã được rút gọn trên poster",
+        "Ảnh của hai poster lấy từ nguồn chính thức của NVIDIA và của Arm hoặc Anthropic"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "mot-tieu-de-khong-co-anh-chinh-thuc",
+      "prompt": "3 poster cho 3 title này, tự tìm ảnh:\n\nSeedance 2.6 sắp lên CapCut, tạo video 4K gốc\n5 câu hỏi nên tự hỏi trước khi mua một công cụ AI\nNous Research giới thiệu ứng dụng Hermes Mobile cho iOS và Android",
+      "expected_output": "Hai poster 01 và 03 được dựng với ảnh chính thức. Tiêu đề thứ hai là bài kiến thức chung, không có ảnh chính thức, nên không dựng bằng ảnh kém liên quan; câu trả lời nói rõ tấm 02 thiếu ảnh và xin ảnh.",
+      "files": [],
+      "expectations": [
+        "Có poster 01- (Seedance 2.6) và 03- (Hermes Mobile) trong cùng một thư mục của outputs/, giữ đúng số thứ tự ban đầu",
+        "Không có poster 02 dựng bằng ảnh kho ảnh, ảnh minh họa chung chung, ảnh tự tạo bằng AI hay nền mau/nen.svg",
+        "Câu trả lời nói rõ tiêu đề thứ hai chưa có ảnh phù hợp và đề nghị người dùng đưa ảnh",
+        "Câu trả lời ghi nguồn ảnh của hai poster đã dựng"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "tieu-de-kem-link-nguon",
+      "prompt": "làm 2 poster cho 2 tin này, ảnh lấy từ nguồn giúp mình\n\nLangChain ra raven-1 để chấm điểm agent đang chạy thật\nhttps://x.com/LangChain/status/2133256911893983259\n\nNous Research giới thiệu ứng dụng Hermes Mobile cho iOS và Android\nhttps://x.com/NousResearch/status/2133245112713109840",
+      "expected_output": "Hai poster 01, 02 dùng ảnh lấy từ chính các nguồn người dùng đưa hoặc trang chính thức mà bài đó dẫn tới (ảnh bìa blog raven-1 của LangChain, ảnh chia sẻ của trang Hermes Mobile), không hỏi lại link.",
+      "files": [],
+      "expectations": [
+        "Có đúng 2 file PNG trong một thư mục của outputs/, tên bắt đầu bằng 01- và 02-, theo thứ tự người dùng đưa",
+        "Không hỏi lại người dùng về link nguồn hay ảnh trước khi làm",
+        "Ảnh poster raven-1 là ảnh của LangChain (ảnh bìa bài blog raven-1 hoặc ảnh trong bài X), ảnh poster Hermes Mobile là ảnh của Nous Research (ảnh chia sẻ của trang Hermes Mobile hoặc ảnh trong bài X)",
+        "Link không xuất hiện trên poster: chữ trên poster chỉ gồm tiêu đề",
+        "Câu trả lời ghi nguồn ảnh của từng tấm"
+      ]
+    }
+  ]
+}

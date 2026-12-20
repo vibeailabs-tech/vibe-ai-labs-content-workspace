@@ -17,6 +17,7 @@ fb-writing  →  poster-layout  →  design-brief
 | `design-brief` | Đọc brandkit và viết design brief sẵn sàng cho designer; khi nhận bố cục đã duyệt thì giữ nguyên chữ và chỉ thêm lớp thiết kế, ghép với template của kit. | `3. brief-design/skill/` |
 | `post-to-brief` | Điều phối cả ba bước, dừng chờ duyệt sau bài viết và sau bố cục, lưu kết quả vào `outputs/`. | `.devin/skills/post-to-brief/` |
 | `tin-frame` | Đổ một ảnh và một tiêu đề vào khung tin vuông có sẵn rồi xuất PNG. Nằm ngoài chuỗi trên; cách chạy xem `4. poster-frames/README.md`. | `4. poster-frames/` |
+| `titles-to-posters` | Nhận nhiều tiêu đề, tự tìm ảnh chính thức cho từng tiêu đề, dựng bằng khung của `tin-frame` và gom cả bộ PNG đánh số vào một thư mục trong `outputs/`. | `5. titles-to-posters/` |
 
 ## Cấu trúc thư mục
 
@@ -26,6 +27,7 @@ fb-writing  →  poster-layout  →  design-brief
 │   ├── fb-writing     → ../../1. fb-writing                              (symlink)
 │   ├── poster-layout  → ../../2. poster-layout/.devin/skills/poster-layout (symlink)
 │   ├── design-brief   → ../../3. brief-design/skill                       (symlink)
+│   ├── titles-to-posters → ../../5. titles-to-posters                     (symlink)
 │   └── post-to-brief/                                                     (thư mục thật)
 ├── 1. fb-writing/          SKILL.md, references/, scripts/check_post.py, evals/
 ├── 2. poster-layout/       skill poster-layout + evals
@@ -33,6 +35,7 @@ fb-writing  →  poster-layout  →  design-brief
 │   ├── skill/              SKILL.md, scripts/pdf_text.swift
 │   └── brandkit/           Design Team Kit (poster) v1.0
 ├── 4. poster-frames/       skill tin-frame: khung tin vuông, scripts/render.py, xuat.sh
+├── 5. titles-to-posters/   SKILL.md, scripts/find_image.py, scripts/make_set.py, evals/
 ├── brandkit → 3. brief-design/brandkit                                    (symlink)
 ├── outputs/                kết quả mỗi lần chạy: outputs/<ngày>-<tên-ngắn>/
 └── AGENTS.md               quy tắc cho agent làm việc trong workspace
@@ -55,6 +58,7 @@ Quy tắc chính cho poster: một thông điệp, một CTA, headline ≤ 8 t�
    - "bài này lên bố cục poster" → `poster-layout`
    - "viết design brief cho poster Facebook vuông từ bố cục này" → `design-brief`
    - "viết bài rồi làm poster và brief luôn" → `post-to-brief`
+   - "4 poster cho 4 title này, tự tìm ảnh" → `titles-to-posters`
 
 ## Lệnh hữu ích
 
@@ -64,6 +68,10 @@ python3 ".devin/skills/fb-writing/scripts/check_post.py" <file> --type content|s
 
 # Đọc PDF trong brandkit khi không có pdftotext (macOS)
 swift ".devin/skills/design-brief/scripts/pdf_text.swift" <file.pdf>
+
+# Tải ảnh ứng viên từ bài X hoặc trang web, rồi dựng bộ poster từ file kê
+python3 ".devin/skills/titles-to-posters/scripts/find_image.py" <link>
+python3 ".devin/skills/titles-to-posters/scripts/make_set.py" <file-kê.json>
 ```
 
 ## Liên hệ

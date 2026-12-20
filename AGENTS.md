@@ -4,15 +4,17 @@ Chuỗi nội dung: `fb-writing` (bài Facebook) → `poster-layout` (bố cục
 
 ## Vị trí file
 
-- `.devin/skills/fb-writing`, `poster-layout`, `design-brief` là **symlink** tới bản gốc:
+- `.devin/skills/fb-writing`, `poster-layout`, `design-brief`, `titles-to-posters` là **symlink** tới bản gốc:
   - `1. fb-writing/`
   - `2. poster-layout/.devin/skills/poster-layout/`
   - `3. brief-design/skill/`
+  - `5. titles-to-posters/`
 - `.devin/skills/post-to-brief/` là thư mục thật.
 - `brandkit` ở gốc là symlink tới `3. brief-design/brandkit/`.
 - Công cụ sửa file không ghi qua symlink: khi sửa skill hoặc brandkit, dùng đường dẫn gốc ở trên. Tìm kiếm đệ quy từ gốc cũng bỏ qua symlink, nên hãy tìm thẳng trong `brandkit/`.
 - Kết quả mỗi lần chạy chuỗi nằm trong `outputs/<ngày>-<tên-ngắn>/`.
-- `4. poster-frames/` là skill `tin-frame`: đổ ảnh và tiêu đề vào khung tin vuông. Gọi skill, đưa title và ảnh. Không áp giới hạn 8 từ của poster thiết kế. Devin nhận skill này qua symlink `.cursor/skills/tin-frame`; đổi tên thư mục thì phải sửa lại symlink. Phần còn lại của `.cursor/` nằm trong `.gitignore`.
+- `4. poster-frames/` là skill `tin-frame`: đổ ảnh và tiêu đề vào khung tin vuông. Gọi skill, đưa title và ảnh. Không áp giới hạn 8 từ của poster thiết kế. Devin nhận skill này qua symlink `.cursor/skills/tin-frame`; đổi tên thư mục thì phải sửa lại symlink. Phần còn lại của `.cursor/` nằm trong `.gitignore`. Skill này đặt `disable-model-invocation: true` nên công cụ skill không gọi được; cần thì đọc thẳng `4. poster-frames/SKILL.md`.
+- `5. titles-to-posters/` là skill `titles-to-posters`: nhận nhiều tiêu đề, tự tìm ảnh chính thức cho từng tiêu đề, dựng bằng khung của `tin-frame` rồi gom PNG đánh số 01, 02… vào `outputs/<ngày>-<tên-bộ>/` (file nguồn nằm trong `source/`). Script của nó tìm `render.py` qua `.cursor/skills/tin-frame`.
 
 ## Quy tắc chung
 
@@ -26,3 +28,5 @@ Chuỗi nội dung: `fb-writing` (bài Facebook) → `poster-layout` (bố cục
 - Liệt kê skill Devin nhận được: `devin skills list`
 - Rà bài Facebook: `python3 ".devin/skills/fb-writing/scripts/check_post.py" <file> --type content|service`
 - Đọc PDF trong brandkit khi không có `pdftotext`: `swift ".devin/skills/design-brief/scripts/pdf_text.swift" <file.pdf>`
+- Tải ảnh ứng viên từ bài X hoặc trang web: `python3 ".devin/skills/titles-to-posters/scripts/find_image.py" <link>`
+- Dựng bộ poster từ file kê: `python3 ".devin/skills/titles-to-posters/scripts/make_set.py" <file-kê.json> [--only 2]`

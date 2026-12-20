@@ -21,7 +21,7 @@ Chuỗi nội dung: `fb-writing` (bài Facebook) → `poster-layout` (bố cục
 - `poster-layout` chỉ trả một bản phác họa bằng chữ (một khung chứa đúng các dòng chữ của poster, dòng lớn nhất được đánh dấu). Nó không đọc brandkit, không đếm từ, không chia vùng hay giải thích.
 - Giới hạn chữ trên poster lấy theo `brandkit/07_Copy_Library/poster-copy-library.md` (tiêu đề ≤ 8 từ, tổng ≤ 30 từ, ≤ 40 từ với danh sách/sự kiện). `design-brief` là bước kiểm tra các mức này.
 - Workspace chỉ giữ bản mới nhất của mỗi skill. Các bản snapshot cũ và thư mục `*-workspace` đã bị xoá ngày 2026-11-11, trước khi có git, nên không khôi phục được.
-- `outputs/` nằm ngoài git. Ngày 2026-12-20 thư mục này được xoá sạch theo yêu cầu (các lần chạy 2026-12-17 đến 2026-12-19), nên không khôi phục được. Cùng ngày, brief Hermes Agent trước nằm lạc trong `brandkit/08_Export_Handoff/` được chuyển sang `outputs/2026-10-17-hermes-agent/`; bản cũ còn trong lịch sử git.
+- `outputs/` nằm ngoài git. Ngày 2026-12-20 thư mục này được xoá sạch theo yêu cầu (các lần chạy 2026-12-17 đến 2026-12-19), nên không khôi phục được. Cùng ngày, brief Hermes Agent nằm lạc trong `brandkit/08_Export_Handoff/` được gỡ khỏi brandkit; bản cũ còn trong lịch sử git (trước commit `85014fc`).
 - Workspace là git repo, remote `origin` = https://github.com/vibeailabs-tech/vibe-ai-labs-working (public, nhánh `main`). Repo cũ https://github.com/vibeailabs-tech/vibe-ai-labs-fb-poster-brief là remote `fb-poster-brief`; chỉ push sang đó khi được yêu cầu. Git chưa cấu hình user; commit dùng `-c user.name="vibeailabs-tech" -c user.email="vibeailabs@gmail.com"`.
 
 ## Lệnh kiểm tra

@@ -14,7 +14,7 @@ Viết hay thôi thì chưa đủ. Mỗi bài cần có **một ý tưởng trun
 Dùng thẻ này để định hướng nhanh. Khi cần chi tiết hoặc khi có điểm nào chưa rõ, hãy đọc file nguồn tương ứng bên dưới thay vì suy đoán.
 
 - **Tiêu đề chính:** đúng một emoji ở đầu, sau đó IN HOA TOÀN BỘ trên một dòng, kể cả phần sau dấu hai chấm và tên sản phẩm. Trong thân bài vẫn viết ChatGPT, Gemini, Vibe AI Labs như bình thường.
-- **Bản tin AI:** Loại 1. Dùng `📰 TIN TỨC AI: [TIN NỔI BẬT]`, không ghi ngày hay buổi trong tiêu đề. Bắt buộc có đoạn dẫn ngay dưới tiêu đề, trước tin đầu. Xem mục “Bản tin AI” trong `references/content-post.md`.
+- **Bản tin AI:** Loại 1. Dùng `📰 TIN TỨC AI: [TIN NỔI BẬT]`, không ghi ngày hay buổi trong tiêu đề. Bắt buộc có đoạn dẫn ngay dưới tiêu đề, trước tin đầu. Tiêu đề lấy tin đầu tiên rồi tin thứ hai của bài, đúng thứ tự headline, không nhảy sang tin phía sau; còn tin khác thì kết tiêu đề bằng “VÀ CÁC TIN AI KHÁC”. Mỗi tin trong bài có một emoji riêng theo nội dung, không lặp. Xin “headline” thì liệt kê theo thứ tự, không emoji. Không đưa link vào bài, kể cả khi đầu vào có link. Xem mục “Bản tin AI” trong `references/content-post.md`.
 - **Định vị:** agency tại giao điểm Marketing × AI × Creative. Tagline: Ideas. Intelligence. Real Growth. Thông điệp khung: "Phần lớn doanh nghiệp không thiếu công cụ. Họ thiếu một hệ thống."
 - **Chuỗi tư duy đặc trưng:** Bài toán → Quy trình → Dữ liệu → Giải pháp → Công nghệ. Phương pháp: Audit. Build. Automate. Grow.
 - **Ba năng lực, 19 nhóm dịch vụ:** Marketing số (10), AI & Tự động hóa (4), Thiết kế & Sáng tạo (5). Tên dịch vụ dùng trong bài phải lấy đúng tên nhóm chính thức trong `references/brand-foundation.md` mục 2.

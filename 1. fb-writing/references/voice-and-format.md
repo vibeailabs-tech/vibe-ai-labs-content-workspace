@@ -66,6 +66,7 @@ Quy tắc:
 - Không đặt nhiều emoji liền nhau (tránh "👉👉👉", "🔥🔥").
 - Hạn chế 🔥, 💥, 🚀 vì chúng làm giọng văn ồn ào, kém chuyên môn.
 - Mức dùng emoji phải hợp với độ nghiêm túc của nội dung.
+- Bản tin AI: mỗi tin dùng một emoji riêng theo nội dung tin, không lặp giữa các tin (xem mục “Bản tin AI” trong `content-post.md`).
 
 ## 6. Định dạng bài Facebook
 
@@ -78,8 +79,8 @@ Quy tắc:
 - Dùng bullet cho các ý ngang hàng, đánh số cho các bước theo trình tự.
 - Hạn chế viết HOA cả câu, trừ tiêu đề.
 - Không dùng đường phân cách dài ("—-------") nếu không có mục đích rõ ràng.
-- Facebook không hiển thị markdown. **Không dùng** `**in đậm**`, `#` heading hay `[text](link)` trong bài. Hãy dán link thô và tạo nhấn mạnh bằng cách xuống dòng, viết HOA tiêu đề hoặc emoji định hướng.
-- Link dán ở dạng gọn, bỏ tham số tracking dài (fbclid, utm…) trừ khi người dùng cung cấp kèm.
+- Facebook không hiển thị markdown. **Không dùng** `**in đậm**`, `#` heading hay `[text](link)` trong bài. Tạo nhấn mạnh bằng cách xuống dòng, viết HOA tiêu đề hoặc emoji định hướng.
+- Không đưa link (X, web, bài gốc…) vào bài, kể cả khi đầu vào có link. Nguồn được nêu bằng tên người hoặc tổ chức ngay trong câu. Chỉ chèn link khi người dùng yêu cầu rõ cho bài đó.
 
 ## 7. Độ dài tham khảo
 

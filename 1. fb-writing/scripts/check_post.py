@@ -124,8 +124,13 @@ def check_headline(lines, news):
             warnings.append(("Tiêu đề bản tin cần có dạng '📰 TIN TỨC AI: [TIN NỔI BẬT]'", [title[:80]]))
         if NEWS_DATELINE.search(title):
             warnings.append(("Bỏ ngày, buổi khỏi tiêu đề bản tin; giữ mốc cần thiết trong thân bài", []))
-        if len(lines) < 2 or NEWS_ITEM.match(lines[1]):
+        if len(lines) < 2 or NEWS_ITEM.match(lines[1]) or is_emoji(lines[1][0]):
             warnings.append(("Thiếu đoạn dẫn 1–2 câu giữa tiêu đề và tin đầu tiên", []))
+        items = [l for l in lines[1:] if is_emoji(l[0]) and l[0] not in "🌱👉►" and len(l) <= 120]
+        marks = [l[0] for l in items]
+        repeated = sorted({m for m in marks if marks.count(m) > 1})
+        if repeated:
+            warnings.append(("Bản tin: mỗi tin cần một emoji riêng theo nội dung, đang lặp", repeated))
     return warnings
 
 

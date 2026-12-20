@@ -49,12 +49,13 @@ Nối chủ đề với các vấn đề lớn hơn: tăng trưởng, hiệu su�
 
 Đây là một dạng bài Loại 1. Khi người dùng muốn đăng tin, ưu tiên **chuyện gì vừa xảy ra, ai dùng được, điều gì đáng chú ý**. Không ép từng tin vào cấu trúc bài phân tích bên dưới.
 
-1. **Chọn tin lên tiêu đề.** Chọn theo mức liên quan đến người đọc, tính mới và độ tin cậy, không mặc định lấy hai tin đầu trong danh sách. Việc chọn tin cho tiêu đề không làm đổi thứ tự tin trong thân bài. Chọn 1–2 tin nổi bật nhất, gọi tên sản phẩm và nói rõ nó làm được gì. Chỉ có một tin thì không thêm tin cho đủ cặp.
-2. **Tiêu đề:** `📰 TIN TỨC AI: [ĐIỂM MỚI CỤ THỂ]`. IN HOA cả dòng. “Bản tin AI sáng 15/12” trong đầu vào là mốc tổng hợp, không phải tiêu đề để chép lại. Không đưa ngày, buổi, số lượng tin hay chữ “tin sốt” lên tiêu đề.
-3. **Đoạn đệm bắt buộc:** sau tiêu đề, cách một dòng rồi viết 1–2 câu nối các tin bằng một thay đổi, một điểm khác nhau hoặc một câu hỏi thực tế. Không nhảy thẳng vào `📌`, không nhắc lại nguyên tiêu đề, không chỉ viết “cùng điểm qua”. Nếu nêu số tin, đếm lại sau khi gộp tin trùng.
-4. **Thân bài:** giữ đúng thứ tự các tin như người dùng đưa. Không đảo thứ tự, không đẩy tin lên trước vì nó nằm trên tiêu đề, không dồn các tin sau vào một mục “tin khác”. Chỉ đổi thứ tự khi người dùng yêu cầu rõ. Dùng `📌` cho từng tin, `►` cho các ý nhỏ trong một tin nếu cần. Mỗi tin nêu điểm mới trước, sau đó mới đến ví dụ hoặc giới hạn áp dụng. Giữ đủ các tin riêng biệt người dùng giao, trừ khi họ yêu cầu chọn lọc. Không cố định số mục.
-5. **Nguồn và thời điểm:** đối chiếu thông báo gốc khi có thể. Phân biệt thử nghiệm với phát hành rộng rãi, kết quả nghiên cứu với hiệu quả thực tế. Gắn số liệu với nguồn và điều kiện so sánh. Giữ ngày sự kiện cần thiết trong thân bài; chỉ dùng “sáng nay”, “vừa ra mắt” nếu đúng thời điểm đăng. Không nhận đã xác minh khi chưa đọc được nguồn.
-6. **Góc nhìn từ Vibe AI Labs:** nối tin chính với một việc cụ thể người đọc có thể thử, điểm cần kiểm tra hoặc tiêu chí đo. Ví dụ, khi tin nói về AI làm báo cáo, hãy chỉ ra rủi ro nhầm “chưa có dữ liệu” với “0 đơn”, thay vì nhắc lại khẩu hiệu của thương hiệu.
+1. **Tin lên tiêu đề.** Tiêu đề đi theo đúng thứ tự headline trong thân bài: lấy tin đầu tiên, rồi tin thứ hai. Không nhảy sang tin phía sau (ví dụ tin 1 rồi tin 5), kể cả khi tin đó nổi bật hơn, và không đảo thứ tự. Nếu tin thứ hai và thứ ba nói về cùng một sản phẩm thì gộp ý của chúng vào một vế. Gọi tên sản phẩm và nói rõ nó làm được gì. Chỉ có một tin thì không thêm tin cho đủ cặp. Thứ tự tin trong thân bài vẫn giữ như người dùng đưa.
+2. **Tiêu đề:** `📰 TIN TỨC AI: [ĐIỂM MỚI CỤ THỂ]`. IN HOA cả dòng. “Bản tin AI sáng 15/12” trong đầu vào là mốc tổng hợp, không phải tiêu đề để chép lại. Không đưa ngày, buổi, số lượng tin hay chữ “tin sốt” lên tiêu đề. Khi thân bài còn tin khác ngoài các tin trên tiêu đề, kết tiêu đề bằng “VÀ CÁC TIN AI KHÁC”.
+3. **Đoạn đệm bắt buộc:** sau tiêu đề, cách một dòng rồi viết 1–2 câu nối các tin bằng một thay đổi, một điểm khác nhau hoặc một câu hỏi thực tế. Không nhảy thẳng vào tin đầu tiên, không nhắc lại nguyên tiêu đề, không chỉ viết “cùng điểm qua”. Nếu nêu số tin, đếm lại sau khi gộp tin trùng.
+4. **Thân bài:** giữ đúng thứ tự các tin như người dùng đưa. Không đảo thứ tự, không đẩy tin lên trước vì nó nằm trên tiêu đề, không dồn các tin sau vào một mục “tin khác”. Chỉ đổi thứ tự khi người dùng yêu cầu rõ. Mỗi tin mở bằng một dòng tiêu đề ngắn có **một emoji riêng hợp với nội dung tin**, ví dụ 🎙️ giọng nói, ⚡ tốc độ, 💰 giá và chi phí, 🔓 open-weights, 🖥️ máy tính, 🛡️ an toàn, ⚙️ hạ tầng và chip, 🎨 giao diện. Không dùng chung một emoji (như `📌`) cho mọi tin, không lặp emoji giữa các tin, tránh 🔥 💥 🚀. Dùng `►` cho các ý nhỏ trong một tin nếu cần. Mỗi tin nêu điểm mới trước, sau đó mới đến ví dụ hoặc giới hạn áp dụng. Giữ đủ các tin riêng biệt người dùng giao, trừ khi họ yêu cầu chọn lọc. Không cố định số mục.
+5. **Nguồn và thời điểm:** đối chiếu thông báo gốc khi có thể. Phân biệt thử nghiệm với phát hành rộng rãi, kết quả nghiên cứu với hiệu quả thực tế. Gắn số liệu với nguồn và điều kiện so sánh. Giữ ngày sự kiện cần thiết trong thân bài; chỉ dùng “sáng nay”, “vừa ra mắt” nếu đúng thời điểm đăng. Không nhận đã xác minh khi chưa đọc được nguồn. Không đưa link vào bài, kể cả các link `[Xem trên X](…)` trong đầu vào: bỏ hết, chỉ giữ tên nguồn trong câu.
+6. **Khi người dùng xin “các headline”:** liệt kê tiêu đề từng tin theo đúng thứ tự trong bài, mỗi dòng một tiêu đề, không kèm emoji và không thêm lời dẫn, trừ khi họ yêu cầu khác.
+7. **Góc nhìn từ Vibe AI Labs:** nối tin chính với một việc cụ thể người đọc có thể thử, điểm cần kiểm tra hoặc tiêu chí đo. Ví dụ, khi tin nói về AI làm báo cáo, hãy chỉ ra rủi ro nhầm “chưa có dữ liệu” với “0 đơn”, thay vì nhắc lại khẩu hiệu của thương hiệu.
 
 Ví dụ phần mở đầu (học nhịp, không dùng lại dữ kiện cho bản tin khác):
 
@@ -63,7 +64,7 @@ Ví dụ phần mở đầu (học nhịp, không dùng lại dữ kiện cho b�
 
 OpenAI và Google cho bạn thêm cách giao việc cho AI trên các ứng dụng quen thuộc. Còn Perplexity thử trả lời một câu hỏi về chi phí: có cần dùng mô hình đắt tiền cho cả những bước đơn giản?
 
-📌 OpenAI ra mắt Skydive trên macOS
+🖥️ OpenAI ra mắt Skydive trên macOS
 ```
 
 ## Cấu trúc đề xuất

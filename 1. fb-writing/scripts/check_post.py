@@ -107,7 +107,7 @@ def count_emojis(text):
     return sum(is_emoji(ch) for ch in text)
 
 
-def check_headline(lines, news):
+def check_headline(lines, news, raw_lines=None):
     title = lines[0]
     warnings = []
     if len(title) > 140:
@@ -131,6 +131,22 @@ def check_headline(lines, news):
         repeated = sorted({m for m in marks if marks.count(m) > 1})
         if repeated:
             warnings.append(("Bản tin: mỗi tin cần một emoji riêng theo nội dung, đang lặp", repeated))
+        item_set = set(items)
+        if raw_lines is not None:
+            tight = [
+                raw_lines[i][:60]
+                for i in range(len(raw_lines) - 1)
+                if raw_lines[i] in item_set and raw_lines[i + 1]
+            ]
+            if tight:
+                warnings.append(("Bản tin: cần cách một dòng trống sau headline tin", tight))
+        body_marks = [
+            l[:60]
+            for l in lines[1:]
+            if l not in item_set and (l.startswith("►") or (is_emoji(l[0]) and l[0] not in "🌱👉"))
+        ]
+        if body_marks:
+            warnings.append(("Bản tin: chỉ đặt emoji ở dòng headline, không thêm emoji hay ► trong nội dung", body_marks))
     return warnings
 
 
@@ -216,12 +232,13 @@ def main():
     if hashtags:
         warnings.append(("Có hashtag (chỉ giữ nếu phù hợp / được yêu cầu)", hashtags))
 
-    lines = [l.strip() for l in text.splitlines() if l.strip()]
+    raw_lines = [l.strip() for l in text.splitlines()]
+    lines = [l for l in raw_lines if l]
     if len(lines) > 1 and lines[0] == "BÀI VIẾT FACEBOOK":
         lines = lines[1:]
     first_line = lines[0]
     news = args.news or bool(NEWS_LABEL.match(first_line))
-    warnings.extend(check_headline(lines, news))
+    warnings.extend(check_headline(lines, news, raw_lines))
     caps = [l for l in lines if len(l) > 15 and l.upper() == l and any(c.isalpha() for c in l)]
     if len(caps) > 2:
         warnings.append(("Quá nhiều dòng viết HOA", [c[:50] for c in caps]))

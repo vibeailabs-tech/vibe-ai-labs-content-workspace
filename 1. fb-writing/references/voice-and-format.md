@@ -66,7 +66,7 @@ Quy tắc:
 - Không đặt nhiều emoji liền nhau (tránh "👉👉👉", "🔥🔥").
 - Hạn chế 🔥, 💥, 🚀 vì chúng làm giọng văn ồn ào, kém chuyên môn.
 - Mức dùng emoji phải hợp với độ nghiêm túc của nội dung.
-- Bản tin AI: mỗi tin dùng một emoji riêng theo nội dung tin, không lặp giữa các tin (xem mục “Bản tin AI” trong `content-post.md`).
+- Bản tin AI: mỗi tin dùng một emoji riêng ở dòng headline theo nội dung tin, không lặp giữa các tin, không thêm emoji hay `►` trong đoạn nội dung của tin, và để một dòng trống ngay sau mỗi headline tin (xem mục “Bản tin AI” trong `content-post.md`).
 
 ## 6. Định dạng bài Facebook
 
